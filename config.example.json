@@ -1,0 +1,20 @@
+{
+  "webhook_url": "",
+  "timezone": "America/Toronto",
+  "language": "en",
+  "whatsapp": {
+    "enabled": false,
+    "to": "whatsapp:+14155552671",
+    "from": "whatsapp:+14155238886",
+    "twilio_account_sid": "ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "twilio_auth_token_env": "TWILIO_AUTH_TOKEN",
+    "max_items": 8
+  },
+  "category_rules": {
+    "Labour": ["employment", "labour", "wages", "unemployment"],
+    "Prices": ["cpi", "price index", "inflation"],
+    "Housing": ["housing", "construction", "building permit"],
+    "Trade": ["exports", "imports", "trade"],
+    "Energy": ["energy", "electricity", "oil", "gas"]
+  }
+}
